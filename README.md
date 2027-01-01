@@ -1,5 +1,14 @@
 # Aryan Yadav
 
+<a href="https://azryann.github.io/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="brain-dark.webp">
+    <img src="brain-light.webp" alt="A line drawing of a brain filled with neurons. Each paper, idea and subject is a neuron, and signals travel between them.">
+  </picture>
+</a>
+
+Step inside my brain: [Research](https://azryann.github.io/#research) · [College](https://azryann.github.io/#college) · [Clubs](https://azryann.github.io/#clubs)
+
 I am a third-year B.Tech student in Electronics and Communication Engineering (minor in AI and Machine Learning) at the Faculty of Technology, University of Delhi. I work on graph neural networks, Kolmogorov-Arnold networks and interpretable machine learning, with applications in health, education and security.
 
 In June 2027 I will join the School of Computing at the Australian National University as a Future Research Talent (FRT) scholar, working on graph learning with Dr. Ahad N. Zehmakan.
